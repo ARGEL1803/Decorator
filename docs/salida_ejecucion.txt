@@ -1,0 +1,19 @@
+=== Servicios de atención — Demostración Decorator ===
+
+--- 1. Componente sin decorar ---
+  Atención básica -> $50.00
+
+--- 2. Decoradores combinados (sin una subclase por combinación) ---
+  Atención básica + Urgente -> $80.00
+  Atención básica + Urgente + Seguimiento SMS -> $90.00
+  Atención básica + Urgente + Seguimiento SMS + Copia certificada -> $115.00
+
+--- 3. El ORDEN de los decoradores cambia el resultado observable ---
+Descuento 10% aplicado ANTES del cargo urgente:
+  Atención básica + Descuento 10% + Urgente -> $75.00
+Descuento 10% aplicado DESPUÉS del cargo urgente:
+  Atención básica + Urgente + Descuento 10% -> $72.00
+
+--- 4. Mismos decoradores, distinto orden de descripción ---
+  Atención básica + Copia certificada + Seguimiento SMS -> $85.00
+  Atención básica + Seguimiento SMS + Copia certificada -> $85.00

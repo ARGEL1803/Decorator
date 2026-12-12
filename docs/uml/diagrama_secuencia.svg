@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 585 472" width="585" height="472" font-family="DejaVu Sans, Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="292.3" y="22.0" font-size="11" text-anchor="middle" fill="#111111" font-weight="bold">Secuencia: costo() de ConSeguimientoSms(AtencionUrgente(AtencionBasica))</text>
+<line x1="78.0" y1="68.0" x2="78.0" y2="416.0" stroke="#999999" stroke-width="1" stroke-dasharray="5,4"/>
+<line x1="219.0" y1="68.0" x2="219.0" y2="416.0" stroke="#999999" stroke-width="1" stroke-dasharray="5,4"/>
+<line x1="367.7" y1="68.0" x2="367.7" y2="416.0" stroke="#999999" stroke-width="1" stroke-dasharray="5,4"/>
+<line x1="503.1" y1="68.0" x2="503.1" y2="416.0" stroke="#999999" stroke-width="1" stroke-dasharray="5,4"/>
+<rect x="30.0" y="42.0" width="96.0" height="26.0" rx="0" fill="#FFF6DC" stroke="#C9A227" stroke-width="1"/>
+<text x="78.0" y="59.0" font-size="9" text-anchor="middle" fill="#111111" font-weight="bold">:Cliente</text>
+<rect x="154.0" y="42.0" width="130.0" height="26.0" rx="0" fill="#FFF6DC" stroke="#C9A227" stroke-width="1"/>
+<text x="219.0" y="59.0" font-size="9" text-anchor="middle" fill="#111111" font-weight="bold">:ConSeguimientoSms</text>
+<rect x="312.0" y="42.0" width="111.5" height="26.0" rx="0" fill="#FFF6DC" stroke="#C9A227" stroke-width="1"/>
+<text x="367.7" y="59.0" font-size="9" text-anchor="middle" fill="#111111" font-weight="bold">:AtencionUrgente</text>
+<rect x="451.5" y="42.0" width="103.2" height="26.0" rx="0" fill="#FFF6DC" stroke="#C9A227" stroke-width="1"/>
+<text x="503.1" y="59.0" font-size="9" text-anchor="middle" fill="#111111" font-weight="bold">:AtencionBasica</text>
+<line x1="78.0" y1="102.0" x2="219.0" y2="102.0" stroke="#333333" stroke-width="1"/>
+<polygon points="219.0,102.0 210.0,98.0 210.0,106.0" fill="#333333" stroke="#333333" stroke-width="1"/>
+<text x="148.5" y="97.0" font-size="8" text-anchor="middle" fill="#222222">costo()</text>
+<line x1="219.0" y1="138.0" x2="367.7" y2="138.0" stroke="#333333" stroke-width="1"/>
+<polygon points="367.7,138.0 358.7,134.0 358.7,142.0" fill="#333333" stroke="#333333" stroke-width="1"/>
+<text x="293.4" y="133.0" font-size="8" text-anchor="middle" fill="#222222">costo()</text>
+<line x1="367.7" y1="174.0" x2="503.1" y2="174.0" stroke="#333333" stroke-width="1"/>
+<polygon points="503.1,174.0 494.1,170.0 494.1,178.0" fill="#333333" stroke="#333333" stroke-width="1"/>
+<text x="435.4" y="169.0" font-size="8" text-anchor="middle" fill="#222222">costo()</text>
+<line x1="503.1" y1="210.0" x2="367.7" y2="210.0" stroke="#333333" stroke-width="1" stroke-dasharray="5,4"/>
+<line x1="367.7" y1="210.0" x2="375.7" y2="206.0" stroke="#333333" stroke-width="1"/>
+<line x1="367.7" y1="210.0" x2="375.7" y2="214.0" stroke="#333333" stroke-width="1"/>
+<text x="435.4" y="205.0" font-size="8" text-anchor="middle" fill="#222222">50.0</text>
+<line x1="367.7" y1="238.0" x2="397.7" y2="238.0" stroke="#333333" stroke-width="1"/>
+<line x1="397.7" y1="238.0" x2="397.7" y2="254.0" stroke="#333333" stroke-width="1"/>
+<line x1="397.7" y1="254.0" x2="367.7" y2="254.0" stroke="#333333" stroke-width="1"/>
+<line x1="367.7" y1="254.0" x2="374.7" y2="250.0" stroke="#333333" stroke-width="1"/>
+<line x1="367.7" y1="254.0" x2="374.7" y2="258.0" stroke="#333333" stroke-width="1"/>
+<text x="403.7" y="249.0" font-size="8" text-anchor="start" fill="#222222">+ 30.0</text>
+<line x1="367.7" y1="292.0" x2="219.0" y2="292.0" stroke="#333333" stroke-width="1" stroke-dasharray="5,4"/>
+<line x1="219.0" y1="292.0" x2="227.0" y2="288.0" stroke="#333333" stroke-width="1"/>
+<line x1="219.0" y1="292.0" x2="227.0" y2="296.0" stroke="#333333" stroke-width="1"/>
+<text x="293.4" y="287.0" font-size="8" text-anchor="middle" fill="#222222">80.0</text>
+<line x1="219.0" y1="320.0" x2="249.0" y2="320.0" stroke="#333333" stroke-width="1"/>
+<line x1="249.0" y1="320.0" x2="249.0" y2="336.0" stroke="#333333" stroke-width="1"/>
+<line x1="249.0" y1="336.0" x2="219.0" y2="336.0" stroke="#333333" stroke-width="1"/>
+<line x1="219.0" y1="336.0" x2="226.0" y2="332.0" stroke="#333333" stroke-width="1"/>
+<line x1="219.0" y1="336.0" x2="226.0" y2="340.0" stroke="#333333" stroke-width="1"/>
+<text x="255.0" y="331.0" font-size="8" text-anchor="start" fill="#222222">+ 10.0</text>
+<line x1="219.0" y1="374.0" x2="78.0" y2="374.0" stroke="#333333" stroke-width="1" stroke-dasharray="5,4"/>
+<line x1="78.0" y1="374.0" x2="86.0" y2="370.0" stroke="#333333" stroke-width="1"/>
+<line x1="78.0" y1="374.0" x2="86.0" y2="378.0" stroke="#333333" stroke-width="1"/>
+<text x="148.5" y="369.0" font-size="8" text-anchor="middle" fill="#222222">90.0</text>
+<rect x="130.8" y="430.0" width="323.1" height="26.0" rx="0" fill="#EAF6EE" stroke="#2A7F62" stroke-width="1"/>
+<text x="292.3" y="447.0" font-size="8" text-anchor="middle" fill="#222222">Cada decorador delega en el envuelto y suma su propia responsabilidad.</text>
+</svg>
